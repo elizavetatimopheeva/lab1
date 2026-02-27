@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="bts-logo">
+                <span>BTS</span>
+            </div>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-value" id="adsShown">0</div>
+                <div class="stat-label">Показов ролика</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="maxAds">7</div>
+                <div class="stat-label">Всего показов</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="intervalTime">3</div>
+                <div class="stat-label">Интервал (сек)</div>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <button class="control-btn" id="controlBtn">ПАУЗА</button>
+        </div>
+
+        <div class="gallery-title">
+            <span>УЧАСТНИКИ BTS</span>
+        </div>
+        
+        <div class="bts-members" id="btsMembers"></div>
+    </div>
+
+    
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <div class="video-container">
+                <video id="btsVideo" width="100%" height="100%" controls>
+                    <source src="../recources/bts.mp4" type="video/mp4">
+                    Видео
+                </video>
+            </div>
+            <div class="video-title-text">BTS - DNA</div>
+            <button class="modal-close-btn" onclick="closeModal()">✕</button>
+        </div>
+    </div>
+
+    <div class="fullscreen-message" id="completionMessage">
+        <button class="close-btn" onclick="closeFullscreenMessage()">✕</button>
+        <div class="message-content">
+            <p class="message-title">Показ завершен</p>
+            <p class="message-subtitle">Показов ролика: <span id="finalCount">7</span></p>
+        </div>
+    </div>
+
+    <script src="../js/script.js" defer></script>
+</body>
+</html>
